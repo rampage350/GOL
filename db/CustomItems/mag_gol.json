@@ -1,0 +1,60 @@
+{
+  "4655e64cacc8f55234395e35": {
+    "itemTplToClone": "5fc23426900b1d5091531e15",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "mags/mag_gol_standard.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "mags/mag_gol_standard.bundle",
+        "rcid": ""
+      },
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0,
+      "Width": 1,
+      "Height": 1
+    },
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 20000,
+    "handbookPriceRoubles": 16000,
+    "locales": {
+      "en": {
+        "name": "GOL Standard",
+        "shortName": "GOL Std",
+        "description": "Standard 5-round magazine for the GOL Magnum."
+      }
+    }
+  },
+  "79989deabaa29db3bfd37ca7": {
+    "itemTplToClone": "5fc23426900b1d5091531e15",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "mags/mag_gol_extended.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "mags/mag_gol_extended.bundle",
+        "rcid": ""
+      },
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0
+    },
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 30000,
+    "handbookPriceRoubles": 25000,
+    "locales": {
+      "en": {
+        "name": "GOL Extended",
+        "shortName": "GOL Ext",
+        "description": "Extended 10-round magazine for the GOL Magnum."
+      }
+    }
+  }
+}

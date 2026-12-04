@@ -1,0 +1,30 @@
+{
+  "66c64a594fb676e761213b5e": {
+    "itemTplToClone": "588892092459774ac91d4b11",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "weapons/gol_magnum.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "weapons/gol_magnum.bundle",
+        "rcid": ""
+      },
+      "Weight": 5.8,
+      "ExaminedByDefault": true,
+      "Width": 6,
+      "Height": 1
+    },
+    "parentId": "5447b6254bdc2dc3278b4568",
+    "handbookParentId": "5b5f798886f77447ed5636b5",
+    "fleaPriceRoubles": 420000,
+    "handbookPriceRoubles": 350000,
+    "locales": {
+      "en": {
+        "name": "GOL Magnum bolt-action sniper rifle",
+        "shortName": "GOL",
+        "description": "Long-range bolt-action sniper rifle chambered in 8.6x63mm Norma Magnum."
+      }
+    }
+  }
+}

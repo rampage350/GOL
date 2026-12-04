@@ -1,0 +1,236 @@
+{
+  "ammoCaliber": "Caliber86x63",
+  "caliberDisplayName": "8.6x63mm Norma Magnum",
+  "ammoTpls": [
+    "cdc75751d73421435b05d7c5",
+    "87c865ca64913995dcdd3120"
+  ],
+  "addToTraders": true,
+  "weapons": [
+    "66c64a594fb676e761213b5e"
+  ],
+  "magazines": [
+    "4655e64cacc8f55234395e35",
+    "79989deabaa29db3bfd37ca7"
+  ],
+  "magazineCapacity": {
+    "4655e64cacc8f55234395e35": 6,
+    "79989deabaa29db3bfd37ca7": 11
+  },
+  "weaponWidth": 6,
+  "weaponHeight": 1,
+  "magazineExtraSizeDown": 0,
+  "ergonomics": 57,
+  "muzzleVelocity": 1023,
+  "effectiveDistance": 1030,
+  "disableFolding": true,
+  "removeSlots": [
+    "mod_barrel",
+    "mod_stock",
+    "mod_pistol_grip"
+  ],
+  "muzzle": {
+    "enabled": true,
+    "slotName": "mod_muzzle",
+    "calibers": [
+      "Caliber86x63",
+      "Caliber762x54R"
+    ],
+    "extraItems": [],
+    "excludeItems": [],
+    "excludeNameContains": [
+      "_762x39",
+      "_545x39",
+      "_556x45",
+      "_9x39",
+      "_9x19",
+      "_9x18",
+      "_9x21",
+      "_57x28",
+      "_46x30",
+      "_366tkm",
+      "_1143x23",
+      "_12g",
+      "_22lr",
+      "_68x51",
+      "_65x35",
+      "_762x51",
+      "_308",
+      "_338",
+      "_86x70",
+      "_127x99",
+      "_50bmg"
+    ]
+  },
+  "extraSlots": {
+    "enabled": true,
+    "sourceWeapons": [
+      "5447a9cd4bdc2dbd208b4567",
+      "5bb2475ed4351e00853264e3"
+    ],
+    "slots": [
+      {
+        "name": "mod_sight_front",
+        "fromSlots": [
+          "mod_sight_front"
+        ],
+        "categories": [],
+        "extraItems": [],
+        "excludeItems": []
+      },
+      {
+        "name": "mod_sight_rear",
+        "fromSlots": [
+          "mod_sight_rear"
+        ],
+        "categories": [],
+        "extraItems": [],
+        "excludeItems": []
+      },
+      {
+        "name": "mod_mount",
+        "fromSlots": [
+          "mod_mount",
+          "mod_mount_000",
+          "mod_mount_001",
+          "mod_mount_002",
+          "mod_mount_003",
+          "mod_mount_004",
+          "mod_mount_005"
+        ],
+        "categories": [
+          "Mount"
+        ],
+        "extraItems": [],
+        "excludeItems": [],
+        "onlyItems": [
+          "5e569a132642e66b0b68015c"
+        ]
+      },
+      {
+        "name": "mod_mount_000",
+        "fromSlots": [
+          "mod_mount",
+          "mod_mount_000",
+          "mod_mount_001",
+          "mod_mount_002",
+          "mod_mount_003",
+          "mod_mount_004",
+          "mod_mount_005"
+        ],
+        "categories": [
+          "Mount"
+        ],
+        "extraItems": [],
+        "excludeItems": [],
+        "excludeNameContains": [],
+        "excludeNames": [],
+        "onlyItems": [
+          "6388c4ac8d895f557a0c6515"
+        ]
+      },
+      {
+        "name": "mod_mount_001",
+        "fromSlots": [
+          "mod_mount",
+          "mod_mount_000",
+          "mod_mount_001",
+          "mod_mount_002",
+          "mod_mount_003",
+          "mod_mount_004",
+          "mod_mount_005"
+        ],
+        "categories": [
+          "Mount"
+        ],
+        "extraItems": [],
+        "excludeItems": [],
+        "onlyNames": [
+          "Magpul M-lok Bipod Mount",
+          "Magpul M-lok Bipod",
+          "M-lok 2.5\" BP"
+        ]
+      },
+      {
+        "name": "mod_mount_002",
+        "fromSlots": [
+          "mod_mount",
+          "mod_mount_000",
+          "mod_mount_001",
+          "mod_mount_002",
+          "mod_mount_003",
+          "mod_mount_004",
+          "mod_mount_005"
+        ],
+        "categories": [
+          "Mount"
+        ],
+        "extraItems": [],
+        "excludeItems": [],
+        "onlyItems": [
+          "59e0be5d86f7742d48765bd2"
+        ]
+      },
+      {
+        "name": "mod_mount_003",
+        "fromSlots": [
+          "mod_mount",
+          "mod_mount_000",
+          "mod_mount_001",
+          "mod_mount_002",
+          "mod_mount_003",
+          "mod_mount_004",
+          "mod_mount_005"
+        ],
+        "categories": [
+          "Mount"
+        ],
+        "extraItems": [],
+        "excludeItems": [],
+        "onlyItems": [
+          "59e0be5d86f7742d48765bd2"
+        ]
+      },
+      {
+        "name": "mod_skin",
+        "onlyItems": [
+          "6a1c0e5b7d2f4a9031c8e401",
+          "6a1c0e5b7d2f4a9031c8e402",
+          "6a1c0e5b7d2f4a9031c8e403",
+          "6a1c0e5b7d2f4a9031c8e404"
+        ]
+      }
+    ]
+  },
+  "rifleBasePrice": 180000,
+  "tierMultipliers": {
+    "1": 1.5,
+    "2": 1.2,
+    "3": 1.0,
+    "4": 0.75
+  },
+  "traderMultipliers": {},
+  "excludeTraderIds": [
+    "579dc571d53a0658a154fbec"
+  ],
+  "magazinePrices": {
+    "4655e64cacc8f55234395e35": 799,
+    "79989deabaa29db3bfd37ca7": 1400
+  },
+  "ammoPrices": {
+    "cdc75751d73421435b05d7c5": 900,
+    "87c865ca64913995dcdd3120": 1500
+  },
+  "skins": [
+    "6a1c0e5b7d2f4a9031c8e401",
+    "6a1c0e5b7d2f4a9031c8e402",
+    "6a1c0e5b7d2f4a9031c8e403",
+    "6a1c0e5b7d2f4a9031c8e404"
+  ],
+  "skinPrices": {
+    "6a1c0e5b7d2f4a9031c8e401": 15000,
+    "6a1c0e5b7d2f4a9031c8e402": 15000,
+    "6a1c0e5b7d2f4a9031c8e403": 15000,
+    "6a1c0e5b7d2f4a9031c8e404": 25000
+  }
+}

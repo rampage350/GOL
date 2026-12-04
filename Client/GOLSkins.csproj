@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Build:  dotnet build -c Release /p:EftDir="C:\SPT"      (EftDir = the SPT / EFT game folder that has BepInEx\ and EscapeFromTarkov_Data\)
+       Copy bin\Release\net472\GOLSkins.dll to  <game>\BepInEx\plugins\GOLSkins\GOLSkins.dll
+       The assembly name MUST stay GOLSkins (the skin bundles store a script reference to assembly "GOLSkins"). -->
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>GOLSkins</AssemblyName>
+    <RootNamespace>GOLSkins</RootNamespace>
+    <LangVersion>9.0</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EftDir Condition="'$(EftDir)' == ''">C:\SPT</EftDir>
+    <Managed>$(EftDir)\EscapeFromTarkov_Data\Managed</Managed>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BepInEx"><HintPath>$(EftDir)\BepInEx\core\BepInEx.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(Managed)\UnityEngine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(Managed)\UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>

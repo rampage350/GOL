@@ -1,0 +1,126 @@
+{
+  "6a1c0e5b7d2f4a9031c8e401": {
+    "itemTplToClone": "6388c4ac8d895f557a0c6515",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "skins/skin_gol_tiger.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "skins/skin_gol_tiger.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.01,
+      "Width": 1,
+      "Height": 1,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0
+    },
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 45000,
+    "handbookPriceRoubles": 38000,
+    "locales": {
+      "en": {
+        "name": "GOL skin: Tiger",
+        "shortName": "Tiger",
+        "description": "Tiger camouflage for the GOL Magnum. Goes in the Skin slot of the weapon builder."
+      }
+    }
+  },
+  "6a1c0e5b7d2f4a9031c8e402": {
+    "itemTplToClone": "6388c4ac8d895f557a0c6515",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "skins/skin_gol_whitetiger.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "skins/skin_gol_whitetiger.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.01,
+      "Width": 1,
+      "Height": 1,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0
+    },
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 45000,
+    "handbookPriceRoubles": 38000,
+    "locales": {
+      "en": {
+        "name": "GOL skin: White Tiger",
+        "shortName": "White Tiger",
+        "description": "White Tiger camouflage for the GOL Magnum. Goes in the Skin slot of the weapon builder."
+      }
+    }
+  },
+  "6a1c0e5b7d2f4a9031c8e403": {
+    "itemTplToClone": "6388c4ac8d895f557a0c6515",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "skins/skin_gol_soccer.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "skins/skin_gol_soccer.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.01,
+      "Width": 1,
+      "Height": 1,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0
+    },
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 45000,
+    "handbookPriceRoubles": 38000,
+    "locales": {
+      "en": {
+        "name": "GOL skin: Soccer",
+        "shortName": "Soccer",
+        "description": "Soccer camouflage for the GOL Magnum. Goes in the Skin slot of the weapon builder."
+      }
+    }
+  },
+  "6a1c0e5b7d2f4a9031c8e404": {
+    "itemTplToClone": "6388c4ac8d895f557a0c6515",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "skins/skin_gol_devil.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "skins/skin_gol_devil.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.01,
+      "Width": 1,
+      "Height": 1,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0
+    },
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 60000,
+    "handbookPriceRoubles": 50000,
+    "locales": {
+      "en": {
+        "name": "GOL skin: Devil",
+        "shortName": "Devil",
+        "description": "Devil camouflage for the GOL Magnum. Goes in the Skin slot of the weapon builder."
+      }
+    }
+  }
+}
