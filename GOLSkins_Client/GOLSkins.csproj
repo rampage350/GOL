@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Build:  dotnet build -c Release /p:EftDir="E:\GAMES\EscapeFromTarkov"      (EftDir = the SPT / EFT game folder that has BepInEx\ and EscapeFromTarkov_Data\)
+       Copy bin\Release\net472\GOLSkins.dll to  <game>\BepInEx\plugins\GOLSkins\GOLSkins.dll   (replace the old one)
+       The assembly name MUST stay GOLSkins (the skin bundles store a script reference to assembly "GOLSkins"). -->
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>GOLSkins</AssemblyName>
+    <RootNamespace>GOLSkins</RootNamespace>
+    <LangVersion>9.0</LangVersion>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <EftDir Condition="'$(EftDir)' == ''">E:\GAMES\EscapeFromTarkov</EftDir>
+    <Managed>$(EftDir)\EscapeFromTarkov_Data\Managed</Managed>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="BepInEx"><HintPath>$(EftDir)\BepInEx\core\BepInEx.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="0Harmony"><HintPath>$(EftDir)\BepInEx\core\0Harmony.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine"><HintPath>$(Managed)\UnityEngine.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="UnityEngine.CoreModule"><HintPath>$(Managed)\UnityEngine.CoreModule.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+  <Target Name="CheckEftDir" BeforeTargets="ResolveAssemblyReferences">
+    <Error Condition="!Exists('$(EftDir)\BepInEx\core\BepInEx.dll')" Text="BepInEx.dll not found under EftDir ($(EftDir)). Pass the folder that contains BepInEx\ and EscapeFromTarkov_Data\: dotnet build -c Release /p:EftDir=&quot;D:\your\SPT&quot;" />
+    <Error Condition="!Exists('$(Managed)\UnityEngine.CoreModule.dll')" Text="UnityEngine.CoreModule.dll not found in $(Managed)." />
+  </Target>
+</Project>

@@ -1,0 +1,9 @@
+E:\RANDOM BULL\GAMES\TARKOV MOD\TEST\GOL\GOLSkins_Client\obj\Release\net472\GOLSkins.csproj.AssemblyReference.cache
+E:\RANDOM BULL\GAMES\TARKOV MOD\TEST\GOL\GOLSkins_Client\obj\Release\net472\GOLSkins.GeneratedMSBuildEditorConfig.editorconfig
+E:\RANDOM BULL\GAMES\TARKOV MOD\TEST\GOL\GOLSkins_Client\obj\Release\net472\GOLSkins.AssemblyInfoInputs.cache
+E:\RANDOM BULL\GAMES\TARKOV MOD\TEST\GOL\GOLSkins_Client\obj\Release\net472\GOLSkins.AssemblyInfo.cs
+E:\RANDOM BULL\GAMES\TARKOV MOD\TEST\GOL\GOLSkins_Client\obj\Release\net472\GOLSkins.csproj.CoreCompileInputs.cache
+E:\RANDOM BULL\GAMES\TARKOV MOD\TEST\GOL\GOLSkins_Client\bin\Release\net472\GOLSkins.dll
+E:\RANDOM BULL\GAMES\TARKOV MOD\TEST\GOL\GOLSkins_Client\bin\Release\net472\GOLSkins.pdb
+E:\RANDOM BULL\GAMES\TARKOV MOD\TEST\GOL\GOLSkins_Client\obj\Release\net472\GOLSkins.dll
+E:\RANDOM BULL\GAMES\TARKOV MOD\TEST\GOL\GOLSkins_Client\obj\Release\net472\GOLSkins.pdb
